@@ -1,0 +1,7 @@
+# Build output (attach PopupCatcher.exe to a GitHub Release instead)
+*.exe
+*.pdb
+
+# Recorded history can contain private commands
+history.jsonl
+test.png
